@@ -27,7 +27,7 @@ Comparable examples include:
 
 1. Maui Shell **is not a Linux distribution**.
 2. Maui Shell **is not a Unix shell**.
-3. Maui Shell **is not a fork of KDE Plasma Desktop**.
+3. Maui Shell **is not a fork of KDE Plasma Desktop or KDE Plasma Nano**.
 4. Maui Shell **is not exclusively a desktop (form factor) interface**.
 5. Maui Shell **is not a desktop environment; it is only the convergent desktop shell**.
 6. Maui Shell **is not an Android launcher replacement**.
