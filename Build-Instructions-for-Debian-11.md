@@ -1,6 +1,6 @@
 ## Debian 11
 #### Debian 10
-##### Maui Shell needs Qt > 15
+##### Maui Shell needs Qt5 > 5.15
 ##### Maui Shell needs KF5 > 5.60
 ##### Maui Shell needs ECM > 5.70
 
