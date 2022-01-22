@@ -1,1 +1,0 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed mollis, tellus vitae lacinia accumsan, ante eros pretium erat, vitae eleifend purus quam mattis ligula.
