@@ -1,5 +1,8 @@
 
 ## Fedora 35
+
+Follow the steps below to compile MauiKit, MauiKit FileBrowsing, and Maui Shell in Fedora 35.
+
 ### Build MauiKit in Fedora 35 (Gnome)
 
 ```
