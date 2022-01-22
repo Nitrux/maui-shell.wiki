@@ -17,13 +17,22 @@ sudo dnf install cmake extra-cmake-modules
 #### Qt5 Dependencies
 
 ```
-sudo dnf install qt5-qtbase-devel qt5-qtx11extras-devel qt5-qtdeclarative-devel qt5-qtquickcontrols2-develqt5-qtsvg-devel
+sudo dnf install qt5-qtbase-devel \
+qt5-qtx11extras-devel \
+qt5-qtdeclarative-devel \
+qt5-qtquickcontrols2-devel \
+qt5-qtsvg-devel
 ```
 
 #### KF5 Dependencies
 
 ```
-sudo dnf install kf5-kwindowsystem-devel kf5-kcoreaddons-develkf5-k18n-devel kf5-kconfig-devel kf5-knotifications-devel kf5-kidletime-devel
+sudo dnf install kf5-kwindowsystem-devel \
+kf5-kcoreaddons-devel\
+kf5-k18n-devel \
+kf5-kconfig-devel \
+kf5-knotifications-devel \
+kf5-kidletime-devel
 ```
 
 #### XCB Dependences
@@ -68,7 +77,9 @@ sudo dnf install qt5-qtwayland-devel
 #### KF5 Dependencies
 
 ```
-sudo dnf install kf5-kservice-devel kf5-kio-devel kf5-kidletime-devel
+sudo dnf install kf5-kservice-devel \
+kf5-kio-devel \
+kf5-kidletime-devel
 ```
 
 #### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
@@ -136,5 +147,10 @@ sudo make install
 ### Runtime Dependencies
 
 ```
-sudo dnf install bluedevil kf5-bluez-qt kf5-kirigami2 kf5-plasma plasma-nm plasma-pa
+sudo dnf install bluedevil \
+kf5-bluez-qt \
+kf5-kirigami2 \
+kf5-plasma \
+plasma-nm \
+plasma-pa
 ```
