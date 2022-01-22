@@ -30,7 +30,7 @@ libxcb-icccm4-dev \
 libxcb-shape0-dev \
 qml-module-qtgraphicaleffects \
 qml-module-qtquick-controls2 \
-qml-module-qtquick-shapes
+qml-module-qtquick-shapes \
 qtbase5-dev \
 qtdeclarative5-dev \
 qtquickcontrols2-5-dev
