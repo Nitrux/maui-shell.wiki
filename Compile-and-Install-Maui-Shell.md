@@ -6,4 +6,4 @@ If neither is an option for you, keep reading.
 
 ***
 
-* [Instructions for Fedora 35](https://github.com/Nitrux/maui-shell/wiki/Fedora-35)
+* [Instructions for Fedora 35 (Gnome)](https://github.com/Nitrux/maui-shell/wiki/Fedora-35)
