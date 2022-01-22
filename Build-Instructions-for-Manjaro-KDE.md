@@ -1,5 +1,7 @@
 ## Manjaro KDE
 
+Manjaro KDE already comes with many KF5 and Qt5 packages needed to compile MauiKit, MauiKit FileBrowsing, and Maui Shell.
+
 ### Build MauiKit Manjaro KDE
 
 ```
