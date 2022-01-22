@@ -6,7 +6,7 @@
 sudo pacman -S cmake extra-cmake-modules gcc make
 ```
 
-### Compile MauiKit
+#### Compile MauiKit
 
 ```
 cmake \
@@ -31,7 +31,7 @@ make
 sudo make install
 ```
 
-### Compile MauiKit FileBrowsing
+#### Compile MauiKit FileBrowsing
 
 ```
 cmake \
@@ -57,7 +57,7 @@ make
 sudo make install
 ```
 
-### Compile Maui Shell (needs MauiKit and MauiKit FIlebrowsing)
+#### Compile Maui Shell (needs MauiKit and MauiKit FIlebrowsing)
 
 ```
 cmake \
