@@ -11,7 +11,10 @@
 ### Build MauiKit in Debian 11 (Mate)
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git \
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
+```
+
+```
 mkdir -p mauikit/build && cd mauikit/build
 ```
 
@@ -67,7 +70,10 @@ sudo make install
 ### Build MauiKit FileBrowsing Debian 11 (Mate)
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git \
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+```
+
+```
 mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
 
@@ -110,7 +116,10 @@ sudo make install
 
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git \
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+```
+
+```
 mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
