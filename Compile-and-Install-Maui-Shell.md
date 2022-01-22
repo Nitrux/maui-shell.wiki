@@ -18,7 +18,7 @@ If neither is an option for you, keep reading.
 
 ### Manual Installation
 
-* [Instructions for Debian 11](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian-11)
+* [Instructions for Debian 11 (Mate)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian-11)
 * [Instructions for Fedora 35 (Gnome)](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
 * [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
 * [Instructions for Ubuntu 20.04](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu-20.04)
