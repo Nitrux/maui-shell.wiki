@@ -74,6 +74,11 @@ sudo dnf install kf5-kservice-devel kf5-kio-devel kf5-kidletime-devel
 #### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
 
 ```
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
+```
+
+```
 cmake \
 -DCMAKE_INSTALL_PREFIX=/usr \
 -DENABLE_BSYMBOLICFUNCTIONS=OFF \
@@ -98,6 +103,11 @@ sudo make install
 ```
 
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
+
+```
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+mkdir -p maui-shell/build && cd maui-shell/build
+```
 
 ```
 cmake \
