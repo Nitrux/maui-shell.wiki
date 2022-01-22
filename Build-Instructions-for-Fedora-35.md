@@ -6,7 +6,7 @@ Follow the steps below to compile MauiKit, MauiKit FileBrowsing, and Maui Shell 
 ### Build MauiKit in Fedora 35 (Gnome)
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git \
 mkdir -p mauikit/build && cd mauikit/build
 ```
 
@@ -74,7 +74,7 @@ sudo dnf install kf5-kservice-devel kf5-kio-devel kf5-kidletime-devel
 #### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git \
 mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
 
@@ -105,7 +105,7 @@ sudo make install
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git \
 mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
