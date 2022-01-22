@@ -1,4 +1,4 @@
-Welcome to the Maui Shell wiki!
+# Welcome to the Maui Shell wiki!
 
 ![](https://mauikit.org/wp-content/uploads/2018/12/maui_project_logo.png)
 
