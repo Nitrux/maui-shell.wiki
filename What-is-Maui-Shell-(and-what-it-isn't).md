@@ -31,3 +31,4 @@ Comparable examples include:
 4. Maui Shell **is not exclusively a desktop (form factor) interface**.
 5. Maui Shell **is not a desktop environment; it is only the convergent desktop shell**.
 6. Maui Shell **is not an Android launcher replacement**.
+7. Maui Shell **does not require a [docking station to operate](https://en.wikipedia.org/wiki/Docking_station)**.
