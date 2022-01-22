@@ -13,7 +13,7 @@ mkdir -p mauikit/build && cd mauikit/build
 ```
 
 ```
-sudo apt install cmake extra-cmake-modules
+sudo apt install cmake extra-cmake-modules build-essential gettext
 ```
 
 #### Qt5 and KF5 Dependencies
