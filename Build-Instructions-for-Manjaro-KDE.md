@@ -5,7 +5,10 @@ Manjaro KDE already comes with many KF5 and Qt5 packages needed to compile MauiK
 ### Build MauiKit Manjaro KDE
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git \
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
+```
+
+```
 mkdir -p mauikit/build && cd mauikit/build
 ```
 
@@ -43,7 +46,10 @@ sudo make install
 #### Compile MauiKit FileBrowsing
 
 ```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git \
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+```
+
+```
 mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
 
@@ -74,7 +80,10 @@ sudo make install
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git \
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+```
+
+```
 mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
