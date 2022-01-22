@@ -21,12 +21,12 @@ Comparable examples include:
 
 * Plasma Desktop+Plasma Nano.
 * Gnome Shell+Phosh.
-* Lomiri (formerly Unity8.)
+* Lomiri (formerly Unity8).
 
 Comparable user experience examples include:
 
-* Samsung DeX
-* Huawei Easy Projection
+* Samsung DeX.
+* Huawei Easy Projection.
 
 ## What Maui Shell is not
 
