@@ -1,0 +1,167 @@
+## Ubuntu 20.04
+##### Maui Shell needs ECM > 5.70
+
+⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Focal Fossa repositories.
+
+Therefore, we recommend either adding the KDE Neon User repository or using Kubuntu 20.04 and adding the Kubuntu Backports PPA.
+
+### Build MauiKit in Ubuntu 20.04
+
+```
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
+mkdir -p mauikit/build && cd mauikit/build
+```
+
+```
+sudo apt install cmake extra-cmake-modules
+```
+
+#### Qt5 and KF5 Dependencies
+
+```
+sudo apt install libkf5i18n-dev \
+libkf5kio-dev \
+libkf5notifications-dev \
+libkf5solid-dev \
+libkf5syntaxhighlighting-dev \
+libqt5svg5-dev \
+libqt5x11extras5-dev\
+libxcb-icccm4-dev \
+libxcb-shape0-dev \
+qml-module-qtgraphicaleffects \
+qml-module-qtquick-controls2 \
+qml-module-qtquick-shapes
+qtbase5-dev \
+qtdeclarative5-dev \
+qtquickcontrols2-5-dev
+```
+
+#### Compile MauiKit
+
+```
+cmake \
+-DCMAKE_INSTALL_PREFIX=/usr \
+-DENABLE_BSYMBOLICFUNCTIONS=OFF \
+-DQUICK_COMPILER=ON \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_SYSCONFDIR=/etc \
+-DCMAKE_INSTALL_LOCALSTATEDIR=/var \
+-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu ..
+```
+
+```
+make
+```
+
+```
+sudo make install
+```
+
+### Build MauiKit FileBrowsing Ubuntu 20.04
+
+```
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
+
+```
+
+```
+sudo apt install libkf5coreaddons-dev \
+libkf5i18n-dev \
+libkf5kio-dev \
+qtbase5-dev \
+qtdeclarative5-dev \
+qtquickcontrols2-5-dev
+```
+
+#### Compile MauiKit FileBrowsing (needs MauiKit and KIO)
+
+```
+cmake \
+-DCMAKE_INSTALL_PREFIX=/usr \
+-DENABLE_BSYMBOLICFUNCTIONS=OFF \
+-DQUICK_COMPILER=ON \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_SYSCONFDIR=/etc \
+-DCMAKE_INSTALL_LOCALSTATEDIR=/var \
+-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DCMAKE_PREFIX_PATH=/usr/lib/x86_64-linux-gnu/cmake/MauiKit ..
+```
+
+```
+make
+```
+
+```
+sudo make install
+```
+
+
+### Build Maui Shell Ubuntu 20.04
+
+
+```
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+mkdir -p maui-shell/build && cd maui-shell/build
+```
+
+```
+sudo apt install libkf5config-dev \
+libkf5coreaddons-dev \
+libkf5i18n-dev \
+libkf5idletime-dev \
+libkf5kio-dev \
+libkf5notifications-dev \
+libkf5service-dev \
+libqt5svg5-dev \
+libqt5waylandcompositor5-dev \
+qtbase5-dev \
+qtdeclarative5-dev \
+qtquickcontrols2-5-dev
+```
+
+#### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
+
+```
+cmake \
+-DCMAKE_INSTALL_PREFIX=/usr \
+-DENABLE_BSYMBOLICFUNCTIONS=OFF \
+-DQUICK_COMPILER=ON \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_SYSCONFDIR=/etc \
+-DCMAKE_INSTALL_LOCALSTATEDIR=/var \
+-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DCMAKE_PREFIX_PATH="/usr/lib/x86_64-linux-gnu/cmake/MauiKit;/usr/lib/x86_64-linux-gnu/cmake/MauiKitFileBrowsing"  ..
+```
+
+```
+make
+```
+
+```
+sudo make install
+```
+
+
+### Runtime Dependencies
+
+```
+sudo apt install bluedevil \
+libkf5bluezqt6 \
+qml-module-org-kde-bluezqt \
+libkf5kirigami2-5 \
+qml-module-org-kde-kirigami2 \
+plasma-framework \
+plasma-nm \
+plasma-pa
+```
