@@ -1,5 +1,5 @@
 * [Home](https://github.com/Nitrux/maui-shell/wiki)
-* [What is Maui Shell (and what it isn't)](https://github.com/Nitrux/maui-shell/wiki/What-is-Maui-Shell)
+* [What is Maui Shell (and what it isn't)](https://github.com/Nitrux/maui-shell/wiki/What-is-Maui-Shell-(and-what-it-isn't))
 * [Compile and Install Maui Shell](https://github.com/Nitrux/maui-shell/wiki/Compile-and-Install-Maui-Shell)
   * Debian 11
   * [Fedora 35](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
