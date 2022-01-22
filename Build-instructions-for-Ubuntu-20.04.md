@@ -25,7 +25,7 @@ libkf5notifications-dev \
 libkf5solid-dev \
 libkf5syntaxhighlighting-dev \
 libqt5svg5-dev \
-libqt5x11extras5-dev\
+libqt5x11extras5-dev \
 libxcb-icccm4-dev \
 libxcb-shape0-dev \
 qml-module-qtgraphicaleffects \
