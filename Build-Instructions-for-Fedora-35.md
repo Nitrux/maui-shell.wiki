@@ -71,7 +71,7 @@ sudo dnf install qt5-qtwayland-devel
 sudo dnf install kf5-kservice-devel kf5-kio-devel kf5-kidletime-devel
 ```
 
-### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
+#### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
 
 ```
 cmake \
@@ -97,7 +97,7 @@ make
 sudo make install
 ```
 
-### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
+#### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
 
 ```
 cmake \
