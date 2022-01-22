@@ -4,4 +4,4 @@
 
 _Maui Shell is a convergent shell for desktops, tablets, and phones._
 
-Please use the sidebar to the right to navigate this wiki. If there's missing information, please create an issue.
+Please use the sidebar to the right to navigate this wiki. If there's missing information, please create an issue or [create a PR](https://stackoverflow.com/questions/10642928/how-to-pull-request-a-wiki-page-on-github).
