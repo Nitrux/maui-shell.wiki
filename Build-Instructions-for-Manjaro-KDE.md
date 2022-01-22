@@ -38,6 +38,8 @@ make
 sudo make install
 ```
 
+### Build Maui Shell Manjaro KDE
+
 #### Compile MauiKit FileBrowsing
 
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
