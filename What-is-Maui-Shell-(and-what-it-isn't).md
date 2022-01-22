@@ -23,6 +23,11 @@ Comparable examples include:
 * Gnome Shell+Phosh.
 * Lomiri (formerly Unity8.)
 
+Comparable user experience examples include:
+
+* Samsung DeX
+* Huawei Easy Projection
+
 ## What Maui Shell is not
 
 1. Maui Shell **is not a Linux distribution**.
