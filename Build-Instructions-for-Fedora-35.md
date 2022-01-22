@@ -59,13 +59,13 @@ sudo make install
 
 ### Build Maui Shell Fedora 35
 
-### Qt5 Dependencies
+#### Qt5 Dependencies
 
 ```
 sudo dnf install qt5-qtwayland-devel
 ```
 
-### KF5 Dependencies
+#### KF5 Dependencies
 
 ```
 sudo dnf install kf5-kservice-devel kf5-kio-devel kf5-kidletime-devel
