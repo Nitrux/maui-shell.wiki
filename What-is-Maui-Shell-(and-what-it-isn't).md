@@ -29,4 +29,4 @@ Comparable examples include:
 2. Maui Shell **is not a Unix shell**.
 3. Maui Shell **is not a fork of KDE Plasma Desktop**.
 4. Maui Shell **is not exclusively a desktop (form factor) interface**.
-
+5. Maui Shell **is not a desktop environment; it is only the convergent desktop shell**.
