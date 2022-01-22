@@ -11,7 +11,11 @@ Maui Shell is composed of two parts:
 
 ## What Maui Shell is
 
-Maui Shell is a convergent shell for desktops, tablets, and phones.
+Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not referring to the desktop form factor specifically or exclusively; also see “[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)“).
+
+A **desktop shell** or [graphical shell](https://en.wikipedia.org/wiki/Shell_(computing)#Graphical_shells) is but one of the components of a [desktop environment](https://en.wikipedia.org/wiki/Desktop_environment) (read: an implementation of the [desktop metaphor](https://en.wikipedia.org/wiki/Desktop_metaphor) made of a bundle of programs running on top of a computer [operating system](https://en.wikipedia.org/wiki/Operating_system) that shares a standard [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface)).
+
+Not to be confused with a [Unix shell](https://en.wikipedia.org/wiki/Unix_shell) (read: command-line [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) or [command-line shell](https://en.wikipedia.org/wiki/Shell_(computing)#Command-line_shells)) that provides a command-line [user interface](https://en.wikipedia.org/wiki/User_interface) for [Unix-like](https://en.wikipedia.org/wiki/Unix-like) [operating systems](https://en.wikipedia.org/wiki/Operating_system), i.e., Bash; and not to be confused with the shell scripting language (read: A **shell script** is a [computer program](https://en.wikipedia.org/wiki/Computer_program) designed to be run by the [Unix shell](https://en.wikipedia.org/wiki/Unix_shell), a [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interpreter).)
 
 Comparable examples include:
 
@@ -21,10 +25,8 @@ Comparable examples include:
 
 ## What Maui Shell is not
 
-Maui Shell **is not a Linux distribution**. 
+1. Maui Shell **is not a Linux distribution**.
+2. Maui Shell **is not a Unix shell**.
+3. Maui Shell **is not a fork of KDE Plasma Desktop**.
+4. Maui Shell **is not exclusively a desktop (form factor) interface**.
 
-Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not referring to the desktop form factor specifically or exclusively; also see “[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)).
-
-A ‘desktop shell’ is but one of the components of a desktop environment (read: an implementation of the [desktop metaphor](https://en.wikipedia.org/wiki/Desktop_metaphor) made of a bundle of programs running on top of a computer [operating system](https://en.wikipedia.org/wiki/Operating_system) that shares a standard [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface)).
-
-Not to be confused with a Unix shell (read: command-line [interpreter](https://en.wikipedia.org/wiki/Interpreter_(computing)) or [shell](https://en.wikipedia.org/wiki/Shell_(computing)) that provides a command-line [user interface](https://en.wikipedia.org/wiki/User_interface) for [Unix-like](https://en.wikipedia.org/wiki/Unix-like) [operating systems](https://en.wikipedia.org/wiki/Operating_system), i.e., Bash; and not to be confused with the shell scripting language (read: A **shell script** is a [computer program](https://en.wikipedia.org/wiki/Computer_program) designed to be run by the [Unix shell](https://en.wikipedia.org/wiki/Unix_shell), a [command-line interpreter](https://en.wikipedia.org/wiki/Command-line_interpreter).)
