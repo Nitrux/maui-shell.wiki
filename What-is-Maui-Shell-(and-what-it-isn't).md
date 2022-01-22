@@ -13,6 +13,12 @@ Maui Shell is composed of two parts:
 
 Maui Shell is a convergent shell for desktops, tablets, and phones.
 
+Comparable examples include:
+
+* Plasma Desktop+Plasma Nano
+* Gnome Shell+Phosh
+* Lomiri (formerly Unity8)
+
 ## What Maui Shell is not
 
 Maui Shell **is not a Linux distribution**. 
