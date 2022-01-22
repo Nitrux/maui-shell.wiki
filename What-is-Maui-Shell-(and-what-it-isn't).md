@@ -2,12 +2,10 @@
 
 The objective of Maui Shell is to deploy a convergent desktop shell with different form factors, from mobile phones and tablets to desktop computers. Maui Shell will adapt to various form factors, and there’s no need for multiple versions targeting different form factors. This blog post will cover some details of the shell design and architecture.
 
-Maui Shell is a convergent shell for desktops, tablets, and phones.
-
 Maui Shell is composed of two parts:
 
-Cask is the shell container and elements templates, such as panels, popups, cards, etc.
-Zpace is the composer, which is the layout and places the windows or surfaces into the Cask container.
+* Cask is the shell container and elements templates, such as panels, popups, cards, etc.
+* Zpace is the composer, which is the layout and places the windows or surfaces into the Cask container.
 
 ***
 
