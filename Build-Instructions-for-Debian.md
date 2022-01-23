@@ -14,7 +14,7 @@ We recommend using Debian Sid to compile MauiKit, Mauikit FileBrowsing, and Maui
 #### Debian 11
 ##### Maui Shell needs KF5 > 5.80
 
-* ⚠ Please note that Maui Shell needs version 5.80 or newer of the KF5 libraries, _unavailable_ in the Debian Buster repositories.
+* ⚠ Please note that Maui Shell needs version 5.80 or newer of the KF5 libraries, _unavailable_ in the Debian Bullseye repositories.
 
 ### Build MauiKit in Debian (unstable) (Mate)
 
