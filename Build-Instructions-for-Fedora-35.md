@@ -32,7 +32,7 @@ qt5-qtsvg-devel
 ```
 sudo dnf install kf5-kwindowsystem-devel \
 kf5-kcoreaddons-devel\
-kf5-k18n-devel \
+kf5-ki18n-devel \
 kf5-kconfig-devel \
 kf5-knotifications-devel \
 kf5-kidletime-devel
