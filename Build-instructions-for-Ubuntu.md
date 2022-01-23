@@ -1,6 +1,6 @@
 ## Ubuntu 20.04
 
-We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon User Edition to compile MauiKit, MauiKit FileBrowsing, and Maui Shell
+We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon User Edition to compile MauiKit, MauiKit FileBrowsing, and Maui Shell.
 
 ##### Maui Shell needs ECM > 5.70
 ##### Maui Shell needs KF5 > 5.80
@@ -22,6 +22,10 @@ DEBIAN_FRONTEND=noninteractive apt-key adv --keyserver keyserver.ubuntu.com --re
 ```
 sudo apt update
 ```
+
+## Ubuntu 21.10 +
+
+If you're using a newer Ubuntu release, adding the KDE Neon User repository is unnecessary.
 
 ### Build MauiKit in Ubuntu
 
