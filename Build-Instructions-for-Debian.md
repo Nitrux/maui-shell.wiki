@@ -177,10 +177,13 @@ sudo make install
 ```
 sudo apt install bluedevil \
 libkf5bluezqt6 \
-qml-module-org-kde-bluezqt \
 libkf5kirigami2-5 \
-qml-module-org-kde-kirigami2 \
 plasma-framework \
 plasma-nm \
-plasma-pa
+plasma-pa \
+qml-module-org-kde-bluezqt \
+qml-module-org-kde-kirigami2 \
+qml-module-qt-labs-calendar  \
+qml-module-qt-labs-platform \
+qml-module-qtwayland-compositor
 ```
