@@ -23,7 +23,7 @@ DEBIAN_FRONTEND=noninteractive apt-key adv --keyserver keyserver.ubuntu.com --re
 sudo apt update
 ```
 
-### Build MauiKit in Ubuntu 20.04
+### Build MauiKit in Ubuntu
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
@@ -82,7 +82,7 @@ make
 sudo make install
 ```
 
-### Build MauiKit FileBrowsing Ubuntu 20.04
+### Build MauiKit FileBrowsing Ubuntu
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
@@ -127,7 +127,7 @@ sudo make install
 ```
 
 
-### Build Maui Shell Ubuntu 20.04
+### Build Maui Shell Ubuntu
 
 
 ```
