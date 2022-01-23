@@ -5,4 +5,4 @@
   * [Fedora 35](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
   * [Manjaro KDE](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
   * [Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
-* Roadmap
+* [Roadmap](https://github.com/Nitrux/maui-shell/wiki/Roadmap)
