@@ -21,4 +21,4 @@ If neither is an option for you, keep reading.
 * [Instructions for Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
 * [Instructions for Fedora 35 (Gnome)](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
 * [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
-* [Instructions for Ubuntu 20.04](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu-20.04)
+* [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
