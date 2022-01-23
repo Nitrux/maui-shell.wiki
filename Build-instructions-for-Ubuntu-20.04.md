@@ -1,9 +1,26 @@
 ## Ubuntu 20.04
 ##### Maui Shell needs ECM > 5.70
+##### Maui Shell needs KF5 > 5.80
 
-⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Focal Fossa repositories.
+* ⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Focal Fossa repositories.
+* ⚠ Please note that Maui Shell needs version 5.80 or newer of the KF5 libraries, _unavailable_ in the Focal Fossa repositories.
 
-Therefore, we recommend either adding the KDE Neon User repository or using Kubuntu 20.04 and adding the Kubuntu Backports PPA.
+We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon User Edition to compile MauiKit, MauiKit FileBrowsing, and Maui Shell
+
+#### Add Neon Sources to Ubuntu 20.04
+
+```
+wget -qO /etc/apt/sources.list.d/neon-user-repo.list https://raw.githubusercontent.com/Nitrux/iso-tool/development/configs/files/sources.list.neon.user
+```
+
+```
+DEBIAN_FRONTEND=noninteractive apt-key adv --keyserver keyserver.ubuntu.com --recv-keys \
+	55751E5D > /dev/null
+```
+
+```
+sudo apt update
+```
 
 ### Build MauiKit in Ubuntu 20.04
 
