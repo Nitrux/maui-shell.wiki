@@ -10,3 +10,22 @@ Below is our projected roadmap.
 | 2024         | 2.1.0       | 2.2.0      | 2.3.0        | 2.4.0    |
 
 _Maui Shell is still under active development, so many things can change along the way._
+
+## Unfinished features
+
+Missing features:
+* Multiscreen support
+* Session manager
+* Settings center
+* XWayland shell extension
+
+W.I.P.:
+* Pulseaudio
+* Bluetooth via Bluedevil
+* Drag and drop
+* Network toggles
+* Workspaces
+* MPRIs control.
+* Launcher
+* Dock and Panels
+* XDG-shell extension
