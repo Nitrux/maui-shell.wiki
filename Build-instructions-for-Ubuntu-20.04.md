@@ -8,7 +8,7 @@ We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon Use
 * ⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Focal Fossa repositories.
 * ⚠ Please note that Maui Shell needs version 5.80 or newer of the KF5 libraries, _unavailable_ in the Focal Fossa repositories.
 
-#### Add Neon Sources to Ubuntu 20.04
+#### Add KDE Neon User repository to Ubuntu 20.04
 
 ```
 wget -qO /etc/apt/sources.list.d/neon-user-repo.list https://raw.githubusercontent.com/Nitrux/iso-tool/development/configs/files/sources.list.neon.user
