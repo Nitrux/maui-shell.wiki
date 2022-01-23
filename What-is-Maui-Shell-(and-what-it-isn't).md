@@ -37,3 +37,4 @@ Comparable user experience examples include:
 5. Maui Shell **is not a desktop environment; it is only the convergent desktop shell**.
 6. Maui Shell **is not an Android launcher replacement**.
 7. Maui Shell **does not require a [docking station to operate](https://en.wikipedia.org/wiki/Docking_station)**.
+8. Maui Shell **is not an Android ROM**.
