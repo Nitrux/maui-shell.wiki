@@ -1,6 +1,6 @@
 ## Debian (unstable)
 
-We recommend using Debian Sid or to compile MauiKit, Mauikit FileBrowsing, and Maui Shell.
+We recommend using Debian Sid to compile MauiKit, Mauikit FileBrowsing, and Maui Shell.
 
 #### Debian 10
 ##### Maui Shell needs Qt5 > 5.15
