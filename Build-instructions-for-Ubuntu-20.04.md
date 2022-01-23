@@ -2,10 +2,10 @@
 ##### Maui Shell needs ECM > 5.70
 ##### Maui Shell needs KF5 > 5.80
 
+We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon User Edition to compile MauiKit, MauiKit FileBrowsing, and Maui Shell
+
 * ⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Focal Fossa repositories.
 * ⚠ Please note that Maui Shell needs version 5.80 or newer of the KF5 libraries, _unavailable_ in the Focal Fossa repositories.
-
-We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon User Edition to compile MauiKit, MauiKit FileBrowsing, and Maui Shell
 
 #### Add Neon Sources to Ubuntu 20.04
 
