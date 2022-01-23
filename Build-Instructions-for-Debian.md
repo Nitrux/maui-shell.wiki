@@ -1,14 +1,22 @@
-## Debian 11
+## Debian (unstable)
+
+We recommend using Debian Sid or to compile MauiKit, Mauikit FileBrowsing, and Maui Shell.
+
 #### Debian 10
 ##### Maui Shell needs Qt5 > 5.15
-##### Maui Shell needs KF5 > 5.60
+##### Maui Shell needs KF5 > 5.80
 ##### Maui Shell needs ECM > 5.70
 
 * ⚠ Please note that Maui Shell needs version 5.15 or newer of Qt, _unavailable_ in the Debian Buster repositories.
 * ⚠ Please note that Maui Shell needs version 5.70 or newer of the KF5 libraries, _unavailable_ in the Debian Buster repositories.
 * ⚠ Please note that Maui Shell needs version 5.70 or newer of the `extra-cmake-modules` package, _unavailable_ in the Debian Buster repositories.
 
-### Build MauiKit in Debian 11 (Mate)
+#### Debian 11
+##### Maui Shell needs KF5 > 5.80
+
+* ⚠ Please note that Maui Shell needs version 5.70 or newer of the KF5 libraries, _unavailable_ in the Debian Buster repositories.
+
+### Build MauiKit in Debian (unstable) (Mate)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
@@ -67,7 +75,7 @@ make
 sudo make install
 ```
 
-### Build MauiKit FileBrowsing Debian 11 (Mate)
+### Build MauiKit FileBrowsing Debian (unstable) (Mate)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
@@ -112,7 +120,7 @@ sudo make install
 ```
 
 
-### Build Maui Shell Debian 11 (Mate)
+### Build Maui Shell Debian (unstable) (Mate)
 
 
 ```
