@@ -1,4 +1,4 @@
-# Maui Shell: Cask
+# What is "Cask"?
 
 Cask is the shell layer of Maui Shell, and it encompasses the top panel, popups, cards, notifications, the dock, the launcher, etc.
 
