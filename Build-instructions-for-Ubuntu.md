@@ -154,6 +154,7 @@ libkf5notifications-dev \
 libkf5service-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
+kded5-dev \
 qtbase5-dev \
 qtdeclarative5-dev \
 qtquickcontrols2-5-dev
