@@ -1,1 +1,7 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vehicula hendrerit purus in lobortis. Morbi pharetra purus vel massa faucibus blandit. Etiam at tellus lectus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus eget nisl non est ornare tincidunt vitae laoreet metus. Sed tincidunt dignissim metus, a imperdiet augue tincidunt in. Duis et nisi mollis, euismod arcu sed, mollis ex. Morbi maximus varius velit eget semper. Aliquam diam ligula, lobortis vel est eu, luctus mollis ligula. Morbi commodo venenatis ante eget fermentum. Aliquam erat volutpat. Integer id dui nec nunc pulvinar semper. Suspendisse sed fringilla mauris.
+Zpace is the compositor, which handles the surfaces and windows and takes care of the workspaces, which is what a Wayland compositor is supposed to do.
+
+Zpace uses the Qt Wayland Compositor API.
+
+In this preview version, Maui Shell includes initial support for workspaces. You can access the workspace overview from the bottom area by sliding up and moving between workspaces, sliding left or right. To create a new workspace, slide up, and then from the dock, a new item should be revealed “+” to add a new workspace.
+
+Zpace will take care of handling window positioning on the different form factors:
