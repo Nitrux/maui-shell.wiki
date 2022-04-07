@@ -1,6 +1,6 @@
 # What is "Zpace"?
 
-Zpace is the compositor, which handles the surfaces and windows and takes care of the workspaces, which is what a Wayland compositor is supposed to do.
+Zpace (pronounced as _space_) is the compositor, which handles the surfaces and windows and takes care of the workspaces, which is what a Wayland compositor is supposed to do.
 
 Zpace uses the Qt Wayland Compositor API.
 
