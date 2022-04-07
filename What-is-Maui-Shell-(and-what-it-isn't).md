@@ -4,8 +4,8 @@ The objective of Maui Shell is to deploy a convergent desktop shell with differe
 
 Maui Shell is composed of two parts:
 
-* [Cask](https://github.com/Nitrux/maui-shell/wiki/Cask)is the shell container and elements templates, such as panels, popups, cards, etc.
-* [Zpace](https://github.com/Nitrux/maui-shell/wiki/Zpace)is the composer, which is the layout and places the windows or surfaces into the Cask container.
+* [Cask](https://github.com/Nitrux/maui-shell/wiki/Cask) is the shell container and elements templates, such as panels, popups, cards, etc.
+* [Zpace](https://github.com/Nitrux/maui-shell/wiki/Zpace) is the composer, which is the layout and places the windows or surfaces into the Cask container.
 
 ***
 
