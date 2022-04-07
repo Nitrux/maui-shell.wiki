@@ -1,5 +1,7 @@
 * [Home](https://github.com/Nitrux/maui-shell/wiki)
 * [What is Maui Shell (and what it isn't)](https://github.com/Nitrux/maui-shell/wiki/What-is-Maui-Shell-(and-what-it-isn't))
+  * [What is "Cask"?](https://github.com/Nitrux/maui-shell/wiki/Cask)
+  * [What is "Zpace"?](https://github.com/Nitrux/maui-shell/wiki/Zpace)
 * [Compile and Install Maui Shell](https://github.com/Nitrux/maui-shell/wiki/Compile-and-Install-Maui-Shell)
   * [Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
   * [Fedora 35](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
