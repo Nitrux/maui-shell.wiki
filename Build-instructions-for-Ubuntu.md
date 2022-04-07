@@ -145,7 +145,8 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
 ```
-sudo apt install libkf5config-dev \
+sudo apt install kded5-dev \
+libkf5config-dev \
 libkf5coreaddons-dev \
 libkf5i18n-dev \
 libkf5idletime-dev \
@@ -154,7 +155,6 @@ libkf5notifications-dev \
 libkf5service-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
-kded5-dev \
 qtbase5-dev \
 qtdeclarative5-dev \
 qtquickcontrols2-5-dev
