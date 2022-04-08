@@ -14,14 +14,14 @@ To compile Maui Shell, you need to have the latest MauiKit and MauiKit FileBrows
 
 If neither is an option for you, keep reading.
 
-***
-
 ### Manual Installation
 
 * [Instructions for Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
 * [Instructions for Fedora 35 (Gnome)](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
 * [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
 * [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
+
+---
 
 # AppImage
 
