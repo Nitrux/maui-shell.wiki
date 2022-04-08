@@ -22,3 +22,9 @@ If neither is an option for you, keep reading.
 * [Instructions for Fedora 35 (Gnome)](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
 * [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
 * [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
+
+# AppImage
+
+For users who do not want to compile MauiKit, MauiKit frameworks, and Maui Shell, Maui Shell is available as an AppImage. Click the button below to download it or head over to the Releases tab.
+
+[![appimage-button](https://github.com/UriHerrera/appimage-buttons/blob/main/buttons/appimage-btn-dark.svg)](https://github.com/Nitrux/maui-shell/releases)
