@@ -25,6 +25,6 @@ If neither is an option for you, keep reading.
 
 # AppImage
 
-For users who do not want to compile MauiKit, MauiKit frameworks, and Maui Shell, Maui Shell is available as an AppImage. Click the button below to download it or head over to the Releases tab.
+For users who do not want to compile MauiKit, MauiKit frameworks, and Maui Shell, Maui Shell is available as an AppImage. Click the button below to download it or head over to the _Releases_ tab.
 
 [![appimage-button](https://github.com/UriHerrera/appimage-buttons/blob/main/buttons/appimage-btn-dark.svg)](https://github.com/Nitrux/maui-shell/releases)
