@@ -4,7 +4,7 @@
   * [What is "Zpace"?](https://github.com/Nitrux/maui-shell/wiki/Zpace)
 * [Compile and Install Maui Shell](https://github.com/Nitrux/maui-shell/wiki/Compile-and-Install-Maui-Shell)
   * [Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
-  * [Fedora 35](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
+  * [Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
   * [Manjaro KDE](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
   * [Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
 * [Roadmap](https://github.com/Nitrux/maui-shell/wiki/Roadmap)
