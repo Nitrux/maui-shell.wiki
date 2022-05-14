@@ -13,7 +13,10 @@ mkdir -p mauikit/build && cd mauikit/build
 ```
 
 ```
-sudo pacman -S cmake extra-cmake-modules gcc make
+sudo pacman -S \
+cmake \
+extra-cmake-modules \
+gcc make
 ```
 
 #### Compile MauiKit
