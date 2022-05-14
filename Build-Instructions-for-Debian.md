@@ -27,13 +27,18 @@ mkdir -p mauikit/build && cd mauikit/build
 ```
 
 ```
-sudo apt install cmake extra-cmake-modules build-essential gettext
+sudo apt install \
+cmake \
+extra-cmake-modules \
+build-essential \
+gettext
 ```
 
 #### Qt5 and KF5 Dependencies
 
 ```
-sudo apt install libkf5i18n-dev \
+sudo apt install \
+libkf5i18n-dev \
 libkf5kio-dev \
 libkf5notifications-dev \
 libkf5solid-dev \
@@ -86,7 +91,8 @@ mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
 
 ```
-sudo apt install libkf5coreaddons-dev \
+sudo apt install \
+libkf5coreaddons-dev \
 libkf5i18n-dev \
 libkf5kio-dev \
 qtbase5-dev \
@@ -132,14 +138,21 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
 ```
-sudo apt install kded5-dev \
+sudo apt install \
+kded5-dev \
+libkf5archive-dev \
 libkf5config-dev \
 libkf5coreaddons-dev \
 libkf5i18n-dev \
 libkf5idletime-dev \
+libkf5itemmodels-dev \
 libkf5kio-dev \
 libkf5notifications-dev \
+libkf5package-dev \
+libkf5prison-dev \
 libkf5service-dev \
+libkf5texteditor-dev \
+libkf5unitconversion-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
 qtbase5-dev \
