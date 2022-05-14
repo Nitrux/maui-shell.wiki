@@ -95,7 +95,6 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 sudo pacman -S \
 kinit
-
 ```
 
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
