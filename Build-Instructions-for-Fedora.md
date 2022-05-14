@@ -74,7 +74,58 @@ make
 sudo make install
 ```
 
+### Build MauiKit FileBrowsing Fedora
+
+```
+git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
+```
+
+```
+mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
+```
+
+#### KF5 Dependencies
+
+```
+sudo dnf install \
+kf5-kio-devel
+```
+
+#### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
+
+```
+cmake \
+-DCMAKE_INSTALL_PREFIX=/usr \
+-DENABLE_BSYMBOLICFUNCTIONS=OFF \
+-DQUICK_COMPILER=ON \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_SYSCONFDIR=/etc \
+-DCMAKE_INSTALL_LOCALSTATEDIR=/var \
+-DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
+-DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
+-DCMAKE_VERBOSE_MAKEFILE=ON \
+-DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu \
+-DCMAKE_PREFIX_PATH=/usr/lib/x86_64-linux-gnu/cmake/MauiKit ..
+```
+
+```
+make
+```
+
+```
+sudo make install
+```
+
 ### Build Maui Shell Fedora
+
+```
+git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
+```
+
+```
+mkdir -p maui-shell/build && cd maui-shell/build
+```
 
 #### Qt5 Dependencies
 
@@ -116,49 +167,7 @@ polkit-devel \
 polkit-qt5-1-devel
 ```
 
-#### Compile MauiKit FileBrowsing  (needs MauiKit and KIO)
-
-```
-git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
-```
-
-```
-mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
-```
-
-```
-cmake \
--DCMAKE_INSTALL_PREFIX=/usr \
--DENABLE_BSYMBOLICFUNCTIONS=OFF \
--DQUICK_COMPILER=ON \
--DCMAKE_BUILD_TYPE=Release \
--DCMAKE_INSTALL_SYSCONFDIR=/etc \
--DCMAKE_INSTALL_LOCALSTATEDIR=/var \
--DCMAKE_EXPORT_NO_PACKAGE_REGISTRY=ON \
--DCMAKE_FIND_PACKAGE_NO_PACKAGE_REGISTRY=ON \
--DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
--DCMAKE_VERBOSE_MAKEFILE=ON \
--DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu \
--DCMAKE_PREFIX_PATH=/usr/lib/x86_64-linux-gnu/cmake/MauiKit ..
-```
-
-```
-make
-```
-
-```
-sudo make install
-```
-
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
-
-```
-git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
-```
-
-```
-mkdir -p maui-shell/build && cd maui-shell/build
-```
 
 ```
 cmake \
