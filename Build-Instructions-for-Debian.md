@@ -140,6 +140,7 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 sudo apt install \
 kded5-dev \
+libfontconfig-dev \
 libkf5activities-dev \
 libkf5activitiesstats-dev \
 libkf5archive-dev \
