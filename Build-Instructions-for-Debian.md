@@ -132,7 +132,7 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
 ```
-sudo apt install kded5-dev\
+sudo apt install kded5-dev \
 libkf5config-dev \
 libkf5coreaddons-dev \
 libkf5i18n-dev \
