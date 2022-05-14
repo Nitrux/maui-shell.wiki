@@ -165,6 +165,7 @@ libkf5texteditor-dev \
 libkf5unitconversion-dev \
 libkf5wallet-dev \
 libkf5wayland-dev \
+libphonon4qt5-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
 qtbase5-dev \
