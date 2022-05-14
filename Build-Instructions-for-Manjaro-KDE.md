@@ -44,9 +44,7 @@ make
 sudo make install
 ```
 
-### Build Maui Shell Manjaro KDE
-
-#### Compile MauiKit FileBrowsing
+### Build MauiKit FileBrowsing Manjaro KDE
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
@@ -55,6 +53,8 @@ git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrow
 ```
 mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
+
+#### Compile MauiKit FileBrowsing
 
 ```
 cmake \
@@ -80,7 +80,7 @@ make
 sudo make install
 ```
 
-#### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
+### Build Maui Shell Manjaro KDE
 
 ```
 git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
@@ -89,6 +89,16 @@ git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
 ```
 mkdir -p maui-shell/build && cd maui-shell/build
 ```
+
+#### KF5 Dependencies
+
+```
+sudo pacman -S \
+kinit
+
+```
+
+#### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
 
 ```
 cmake \
