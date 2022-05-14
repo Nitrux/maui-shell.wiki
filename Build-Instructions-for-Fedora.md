@@ -97,6 +97,7 @@ kf5-kded-devel \
 kf5-kdesu-devel \
 kf5-kdoctools-devel \
 kf5-kglobalaccel-devel \
+kf5-kiconthemes-devel \
 kf5-kidletime-devel \
 kf5-kinit-devel \
 kf5-kio-devel \
