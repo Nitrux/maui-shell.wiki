@@ -140,19 +140,30 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 sudo apt install \
 kded5-dev \
+libkf5activities-dev \
+libkf5activitiesstats-dev \
 libkf5archive-dev \
 libkf5config-dev \
 libkf5coreaddons-dev \
+libkf5declarative-dev \
+libkf5doctools-dev \
 libkf5i18n-dev \
 libkf5idletime-dev \
 libkf5itemmodels-dev \
 libkf5kio-dev \
 libkf5notifications-dev \
+libkf5notifyconfig-dev \
 libkf5package-dev \
+libkf5people-dev \
 libkf5prison-dev \
+libkf5runner-dev \
+libkf5runner-dev \
 libkf5service-dev \
+libkf5su \
 libkf5texteditor-dev \
 libkf5unitconversion-dev \
+libkf5wallet-dev \
+libkf5wayland-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
 qtbase5-dev \
