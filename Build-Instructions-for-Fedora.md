@@ -33,7 +33,7 @@ qt5-qtsvg-devel
 #### KF5 Dependencies
 
 ```
-sudo dnf install 
+sudo dnf install \
 kf5-kwindowsystem-devel \
 kf5-kcoreaddons-devel \
 kf5-ki18n-devel \
