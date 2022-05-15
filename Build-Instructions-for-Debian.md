@@ -204,7 +204,8 @@ sudo make install
 ### Runtime Dependencies
 
 ```
-sudo apt install bluedevil \
+sudo apt install \
+bluedevil \
 libkf5bluezqt6 \
 libkf5kirigami2-5 \
 plasma-framework \
