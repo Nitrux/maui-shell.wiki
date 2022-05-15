@@ -24,7 +24,7 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 55751E5D
 sudo apt update && sudo apt upgrade
 ```
 
-## Ubuntu 21.10 + Ubuntu 20.04 with Neon repository
+## Ubuntu 21.10+ and Ubuntu 20.04 with Neon repository
 
 If you're using a newer Ubuntu release, adding the KDE Neon User repository is unnecessary.
 
