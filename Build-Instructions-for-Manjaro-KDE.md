@@ -94,7 +94,8 @@ mkdir -p maui-shell/build && cd maui-shell/build
 
 ```
 sudo pacman -S \
-kinit
+kinit \
+pkgconf
 ```
 
 #### Compile Maui Shell (needs MauiKit and MauiKit FileBrowsing)
@@ -112,7 +113,7 @@ cmake \
 -DCMAKE_INSTALL_RUNSTATEDIR=/run "-GUnix Makefiles" \
 -DCMAKE_VERBOSE_MAKEFILE=ON \
 -DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu \
--DCMAKE_PREFIX_PATH="/usr/lib/x86_64-linux-gnu/cmake/MauiKit;/usr/lib/x86_64-linux-gnu/cmake/MauiKitFileBrowsing"  ..
+-DCMAKE_PREFIX_PATH="/usr/lib/x86_64-linux-gnu/cmake/MauiKit;/usr/lib/x86_64-linux-gnu/cmake/MauiKitFileBrowsing" ..
 ```
 
 ```
