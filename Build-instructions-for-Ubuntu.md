@@ -13,21 +13,25 @@ We recommend adding the KDE Neon User repository to Ubuntu or using KDE Neon Use
 #### Add KDE Neon User repository to Ubuntu 20.04
 
 ```
-wget -qO /etc/apt/sources.list.d/neon-user-repo.list https://raw.githubusercontent.com/Nitrux/iso-tool/development/configs/files/sources.list.neon.user
+sudo wget -qO /etc/apt/sources.list.d/neon-user-repo.list https://raw.githubusercontent.com/Nitrux/iso-tool/development/configs/files/sources.list.neon.user
 ```
 
 ```
-DEBIAN_FRONTEND=noninteractive apt-key adv --keyserver keyserver.ubuntu.com --recv-keys \
-	55751E5D > /dev/null
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 55751E5D
 ```
 
 ```
-sudo apt update
+sudo apt update && sudo apt upgrade
 ```
 
-## Ubuntu 21.10 +
+## Ubuntu 21.10 + Ubuntu 20.04 with Neon repository
 
 If you're using a newer Ubuntu release, adding the KDE Neon User repository is unnecessary.
+
+```
+sudo apt install \
+git
+```
 
 ### Build MauiKit in Ubuntu
 
@@ -40,13 +44,18 @@ mkdir -p mauikit/build && cd mauikit/build
 ```
 
 ```
-sudo apt install cmake extra-cmake-modules build-essential gettext
+sudo apt install \
+cmake \
+extra-cmake-modules \
+build-essential \
+gettext
 ```
 
 #### Qt5 and KF5 Dependencies
 
 ```
-sudo apt install libkf5i18n-dev \
+sudo apt install \
+libkf5i18n-dev \
 libkf5kio-dev \
 libkf5notifications-dev \
 libkf5solid-dev \
@@ -99,7 +108,8 @@ mkdir -p mauikit-filebrowsing/build && cd mauikit-filebrowsing/build
 ```
 
 ```
-sudo apt install libkf5coreaddons-dev \
+sudo apt install \
+libkf5coreaddons-dev \
 libkf5i18n-dev \
 libkf5kio-dev \
 qtbase5-dev \
@@ -145,14 +155,36 @@ mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
 ```
-sudo apt install kded5-dev \
+sudo apt install \
+kded5-dev \
+libfontconfig-dev \
+libkf5activities-dev \
+libkf5activitiesstats-dev \
+libkf5archive-dev \
 libkf5config-dev \
 libkf5coreaddons-dev \
+libkf5declarative-dev \
+libkf5doctools-dev \
 libkf5i18n-dev \
 libkf5idletime-dev \
+libkf5itemmodels-dev \
 libkf5kio-dev \
 libkf5notifications-dev \
+libkf5notifyconfig-dev \
+libkf5package-dev \
+libkf5people-dev \
+libkf5prison-dev \
+libkf5runner-dev \
+libkf5runner-dev \
 libkf5service-dev \
+libkf5su \
+libkf5texteditor-dev \
+libkf5unitconversion-dev \
+libkf5wallet-dev \
+libkf5wayland-dev \
+libphonon4qt5-dev \
+libpolkit-agent-1-dev \
+libpolkit-qt5-1-dev \
 libqt5svg5-dev \
 libqt5waylandcompositor5-dev \
 qtbase5-dev \
@@ -189,7 +221,8 @@ sudo make install
 ### Runtime Dependencies
 
 ```
-sudo apt install bluedevil \
+sudo apt install \
+bluedevil \
 libkf5bluezqt6 \
 libkf5kirigami2-5 \
 plasma-framework \
