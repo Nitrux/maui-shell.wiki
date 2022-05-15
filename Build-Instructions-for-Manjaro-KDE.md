@@ -90,8 +90,6 @@ git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
 mkdir -p maui-shell/build && cd maui-shell/build
 ```
 
-#### KF5 Dependencies
-
 ```
 sudo pacman -S \
 kinit \
