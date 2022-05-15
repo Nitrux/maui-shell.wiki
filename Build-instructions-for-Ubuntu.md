@@ -177,7 +177,7 @@ libkf5prison-dev \
 libkf5runner-dev \
 libkf5runner-dev \
 libkf5service-dev \
-libkf5su \
+libkf5su-dev \
 libkf5texteditor-dev \
 libkf5unitconversion-dev \
 libkf5wallet-dev \
