@@ -19,7 +19,7 @@ If neither is an option for you, keep reading.
 * [Instructions for Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
 * [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
 * [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
-* [Instructions for Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora-35)
+* [Instructions for Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
 
 ---
 
