@@ -247,7 +247,7 @@ sudo apt install -qy --no-install-recommends \
 
 ## Running Maui Shell
 
-On an X11 session run `cask` or `cask -w`
+On an X11 session run `cask` or `cask -w` for windowed mode.
 
 On a Wayland session.
 
@@ -258,4 +258,4 @@ GBM_BACKEND=nvidia-drm
 __GLX_VENDOR_LIBRARY_NAME=nvidia
 ```
 
-Then run `cask` or `cask -w`
+Then run `cask` or `cask -w` for windowed mode.
