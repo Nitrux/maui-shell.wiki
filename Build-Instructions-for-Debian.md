@@ -1,5 +1,3 @@
-# Debian (unstable)
-
 We recommend using Debian Sid to compile Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, Maui Core, Cask Server and Maui Shell.
 
 ## Build Dependencies
