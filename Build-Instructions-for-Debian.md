@@ -240,6 +240,7 @@ sudo apt install -qy --no-install-recommends \
     qml-module-org-kde-kirigami2 \
     qml-module-qt-labs-calendar  \
     qml-module-qt-labs-platform \
+    qml-module-qtmultimedia \
     qml-module-qtwayland-compositor
 ```
 
