@@ -245,7 +245,7 @@ sudo apt install -qy --no-install-recommends \
     qml-module-qtwayland-compositor
 ```
 
-## Runing Maui Shell
+## Running Maui Shell
 
 On an X11 session run `cask` or `cask -w`
 
