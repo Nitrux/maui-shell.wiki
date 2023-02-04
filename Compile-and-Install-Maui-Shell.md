@@ -1,8 +1,8 @@
 # Overview
 
-To compile Maui Shell, you need to have the latest MauiKit and MauiKit FileBrowsing installed in your system. Depending on your distribution, this may mean that it's available out-of-the-box or are installable from an external repository like the AUR.
+To compile Maui Shell, you must have installed the latest Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, and Cask Server in your system. Depending on your distribution, this may mean that it's available out-of-the-box or is installable from the distribution repository or an external repository like the AUR.
 
-### Included
+### Available
 
 * [Nitrux](https://nxos.org)
 
