@@ -20,6 +20,7 @@ If you are still looking for an option for you, keep reading.
 * [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
 * [Instructions for Arch Linux](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Arch-Linux)
 * [Instructions for Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
+* [Instructions for openSUSE](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-openSUSE)
 
 ---
 
