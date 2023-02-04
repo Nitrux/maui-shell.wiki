@@ -17,20 +17,35 @@ sudo apt install -qy --no-install-recommends \
     gettext \
     git \
     gnupg2 \
+    kded5-dev \
     libcanberra-dev \
     libcanberra-pulse \
+    libkf5activities-dev \
+    libkf5activitiesstats-dev \
     libkf5akonadi-dev \
     libkf5akonadicontact-dev \
     libkf5calendarsupport-dev \
     libkf5config-dev \
     libkf5coreaddons-dev \
+    libkf5declarative-dev \
     libkf5eventviews-dev \
     libkf5i18n-dev \
     libkf5idletime-dev \
     libkf5kio-dev \
     libkf5notifications-dev \
+    libkf5notifyconfig-dev \
+    libkf5package-dev \
+    libkf5people-dev \
+    libkf5runner-dev \
     libkf5solid-dev \
+    libkf5su-dev \
     libkf5syntaxhighlighting-dev \
+    libkf5texteditor-dev \
+    libkf5wallet-dev \
+    libkf5wayland-dev \
+    libphonon4qt5-dev \
+    libpolkit-agent-1-dev \
+    libpolkit-qt5-1-dev \
     libpulse-dev \
     libqt5svg5-dev \
     libqt5x11extras5-dev \
@@ -179,7 +194,7 @@ sudo make install
 ## Build and Compile Cask Server in Ubuntu
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/cask-server.git
+git clone --depth 1 --branch main https://github.com/Nitrux/cask-server.git
 
 mkdir -p cask-server/build && cd cask-server/build
 
