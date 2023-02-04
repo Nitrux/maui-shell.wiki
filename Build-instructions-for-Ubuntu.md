@@ -1,4 +1,4 @@
-We recommend using Ubuntu 22.04 or newer to compile Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, Maui Core, Cask Server, and Maui Shell.
+We recommend using Ubuntu 22.10 or newer to compile Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, Maui Core, Cask Server, and Maui Shell.
 
 ## Build Dependencies
 
