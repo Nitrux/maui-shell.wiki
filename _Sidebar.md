@@ -5,6 +5,6 @@
 * [Compile and Install Maui Shell](https://github.com/Nitrux/maui-shell/wiki/Compile-and-Install-Maui-Shell)
   * [Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
   * [Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
-  * [Arch Linux](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Arch Linux)
+  * [Arch Linux](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Arch-Linux)
   * [Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
 * [Roadmap](https://github.com/Nitrux/maui-shell/wiki/Roadmap)
