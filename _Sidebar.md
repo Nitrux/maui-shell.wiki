@@ -7,4 +7,5 @@
   * [Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
   * [Arch Linux](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Arch-Linux)
   * [Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
+  * [openSUSE](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-openSUSE)
 * [Roadmap](https://github.com/Nitrux/maui-shell/wiki/Roadmap)
