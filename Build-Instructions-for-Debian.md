@@ -179,7 +179,7 @@ sudo make install
 ## Build and Compile Cask Server in Debian (unstable) (Mate)
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/cask-server.git
+git clone --depth 1 --branch main https://github.com/Nitrux/cask-server.git
 
 mkdir -p cask-server/build && cd cask-server/build
 
