@@ -1,4 +1,4 @@
-Maui Shell cannot be built in Fedora currently, as Fedora needs a package that provides the following file(s).
+Maui Shell cannot be built in Fedora currently (tested with Fedora 37), as Fedora needs a package that provides the following file(s).
 
 ```
 Qt5SystemInfoConfig.cmake
