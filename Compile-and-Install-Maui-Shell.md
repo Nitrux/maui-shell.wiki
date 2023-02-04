@@ -12,19 +12,19 @@ To compile Maui Shell, you must have installed the latest Maui Manager, MauiKit,
    * Maui Shell is available in the AUR; to install it use an [AUR helper](https://wiki.archlinux.org/title/AUR_helpers), i.e., `yay`.
       * `yay -S maui-shell-git`
 
-If neither is an option for you, keep reading.
+If you are still looking for an option for you, keep reading.
 
 ### Manual Installation
 
 * [Instructions for Debian](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Debian)
 * [Instructions for Ubuntu](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Ubuntu)
-* [Instructions for Manjaro (KDE)](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Manjaro-KDE)
+* [Instructions for Arch Linux](https://github.com/Nitrux/maui-shell/wiki/Build-Instructions-for-Arch-Linux)
 * [Instructions for Fedora](https://github.com/Nitrux/maui-shell/wiki/Build-instructions-for-Fedora)
 
 ---
 
 # AppImage
 
-For users who do not want to compile MauiKit, MauiKit frameworks, and Maui Shell, Maui Shell is available as an AppImage. Click the button below to download it or head over to the _Releases_ tab.
+For users who want to avoid compiling, Maui Shell is available as an AppImage. Click the button below to download it, or head to the _Releases_ tab.
 
 [![appimage-button](https://github.com/UriHerrera/appimage-buttons/blob/main/buttons/appimage-btn-dark.svg)](https://github.com/Nitrux/maui-shell/releases)
