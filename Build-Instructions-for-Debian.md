@@ -1,4 +1,4 @@
-We recommend using Debian Sid to compile Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, Maui Core, Cask Server and Maui Shell.
+We recommend using Debian Sid to compile Maui Manager, MauiKit, MauiKit FileBrowsing, MauiKit Calendar, Maui Core, Cask Server, and Maui Shell.
 
 ## Build Dependencies
 
@@ -154,7 +154,7 @@ sudo make install
 ## Build and Compile Maui Core in Debian (unstable) (Mate)
 
 ```
-git clone --depth 1 --branch master https://github.com/Nitrux/maui-core.git
+git clone --depth 1 --branch main https://github.com/Nitrux/maui-core.git
 
 mkdir -p maui-core/build && cd maui-core/build
 
@@ -246,9 +246,9 @@ sudo apt install -qy --no-install-recommends \
 
 ## Running Maui Shell
 
-On an X11 session run `cask` or `cask -w` for windowed mode.
+To run Maui Shell in an X11 session, run `cask` or `cask -w` for windowed mode.
 
-On a Wayland session.
+To run Maui Shell in a Wayland session.
 
 - Add the following environment variables to your shell configuration if using the Nvidia proprietary driver.
 
