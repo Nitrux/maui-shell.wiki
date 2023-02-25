@@ -66,7 +66,7 @@ sudo apt install -qy --no-install-recommends \
     qtwayland5-private-dev
 ```
 
-## Build and Compile Maui Manager in Debian (unstable) (Mate)
+## Build and Compile Maui Manager in Debian (unstable)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauiman.git
@@ -91,7 +91,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile MauiKit in Debian (unstable) (Mate)
+## Build and Compile MauiKit in Debian (unstable)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit.git
@@ -116,7 +116,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile MauiKit FileBrowsing in Debian (unstable) (Mate)
+## Build and Compile MauiKit FileBrowsing in Debian (unstable)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-filebrowsing.git
@@ -141,7 +141,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile MauiKit Calendar in Debian (unstable) (Mate)
+## Build and Compile MauiKit Calendar in Debian (unstable)
 
 ```
 git clone --depth 1 --branch master https://invent.kde.org/maui/mauikit-calendar.git
@@ -166,7 +166,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile Maui Core in Debian (unstable) (Mate)
+## Build and Compile Maui Core in Debian (unstable)
 
 ```
 git clone --depth 1 --branch main https://github.com/Nitrux/maui-core.git
@@ -191,7 +191,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile Cask Server in Debian (unstable) (Mate)
+## Build and Compile Cask Server in Debian (unstable)
 
 ```
 git clone --depth 1 --branch main https://github.com/Nitrux/cask-server.git
@@ -216,7 +216,7 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Build and Compile Maui Shell in Debian (unstable) (Mate)
+## Build and Compile Maui Shell in Debian (unstable)
 
 ```
 git clone --depth 1 --branch master https://github.com/Nitrux/maui-shell.git
