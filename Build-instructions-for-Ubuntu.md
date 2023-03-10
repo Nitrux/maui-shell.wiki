@@ -46,7 +46,7 @@ sudo apt install -qy --no-install-recommends \
     libkf5texteditor-dev \
     libkf5wallet-dev \
     libkf5wayland-dev \
-    libkkf5unitconversion-dev \
+    libkf5unitconversion-dev \
     libphonon4qt5-dev \
     libpolkit-agent-1-dev \
     libpolkit-qt5-1-dev \
