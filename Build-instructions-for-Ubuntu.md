@@ -18,16 +18,19 @@ sudo apt install -qy --no-install-recommends \
     git \
     gnupg2 \
     kded5-dev \
+    kinit-dev \
     libcanberra-dev \
     libcanberra-pulse \
     libkf5activities-dev \
     libkf5activitiesstats-dev \
     libkf5akonadi-dev \
     libkf5akonadicontact-dev \
+    libkf5archive-dev \
     libkf5calendarsupport-dev \
     libkf5config-dev \
     libkf5coreaddons-dev \
     libkf5declarative-dev \
+    libkf5doctools-dev \
     libkf5eventviews-dev \
     libkf5i18n-dev \
     libkf5idletime-dev \
@@ -43,6 +46,7 @@ sudo apt install -qy --no-install-recommends \
     libkf5texteditor-dev \
     libkf5wallet-dev \
     libkf5wayland-dev \
+    libkkf5unitconversion-dev \
     libphonon4qt5-dev \
     libpolkit-agent-1-dev \
     libpolkit-qt5-1-dev \
