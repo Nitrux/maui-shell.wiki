@@ -1,6 +1,6 @@
 # Overview
 
-The objective of Maui Shell is to deploy a convergent desktop shell with different form factors, from mobile phones and tablets to desktop computers. Maui Shell will adapt to various form factors, and there’s no need for multiple versions targeting different form factors.
+Maui Shell aims to deploy a convergent desktop shell with different form factors, from mobile phones and tablets to desktop computers. Maui Shell will adapt to various form factors, and there's no need for multiple versions targeting different form factors.
 
 Maui Shell is composed of two parts:
 
@@ -11,7 +11,7 @@ Maui Shell is composed of two parts:
 
 ## What Maui Shell is
 
-Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not referring to the desktop form factor specifically or exclusively; also see “[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)“).
+Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not specifically or exclusively to the desktop form factor; also see "[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)").
 
 A **desktop shell** or [graphical shell](https://en.wikipedia.org/wiki/Shell_(computing)#Graphical_shells) is but one of the components of a [desktop environment](https://en.wikipedia.org/wiki/Desktop_environment) (read: an implementation of the [desktop metaphor](https://en.wikipedia.org/wiki/Desktop_metaphor) made of a bundle of programs running on top of a computer [operating system](https://en.wikipedia.org/wiki/Operating_system) that shares a standard [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface)).
 
@@ -34,7 +34,7 @@ Comparable user experience examples include:
 2. Maui Shell **is not a Unix shell**.
 3. Maui Shell **is not a fork of KDE Plasma Desktop or KDE Plasma Nano**.
 4. Maui Shell **is not exclusively a desktop (form factor) interface**.
-5. Maui Shell **is not a desktop environment; it is only the convergent desktop shell**.
+5. Maui Shell **is not a desktop environment but only the convergent desktop shell**.
 6. Maui Shell **is not an Android launcher replacement**.
 7. Maui Shell **does not require a [docking station to operate](https://en.wikipedia.org/wiki/Docking_station)**.
 8. Maui Shell **is not an Android ROM**.
