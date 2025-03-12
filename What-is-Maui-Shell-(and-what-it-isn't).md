@@ -1,6 +1,6 @@
 # Overview
 
-Maui Shell aims to deploy a convergent desktop shell with different form factors, from mobile phones and tablets to desktop computers. Maui Shell will adapt to various form factors, and there's no need for multiple versions targeting different form factors.
+Maui Shell aims to deploy a convergent desktop shell for various form factors, from mobile phones and tablets to desktop computers. It will adapt to various form factors, so there's no need for multiple versions targeting different form factors.
 
 Maui Shell is composed of two parts:
 
