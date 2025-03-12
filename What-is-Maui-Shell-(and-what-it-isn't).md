@@ -1,6 +1,6 @@
 # Overview
 
-Maui Shell aims to deploy a convergent desktop shell for various form factors, from mobile phones and tablets to desktop computers. It will adapt to various form factors, so there's no need for multiple versions targeting different form factors.
+Maui Shell aims to deploy a convergent desktop shell for various form factors, from mobile phones and tablets to desktop computers. It will adapt to these, so there's no need for multiple versions targeting different form factors.
 
 Maui Shell is composed of two parts:
 
@@ -11,7 +11,7 @@ Maui Shell is composed of two parts:
 
 ## What Maui Shell is
 
-Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not specifically or exclusively to the desktop form factor; also see "[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)").
+Maui Shell is a convergent (read: adaptable to multiple form factors) desktop shell (read: interchangeable definition to refer to the graphical workspace of an operating system, not specifically or exclusively to the desktop form factor; also see "[Paper paradigm](https://en.wikipedia.org/wiki/Desktop_metaphor#Paper_paradigm)).
 
 A **desktop shell** or [graphical shell](https://en.wikipedia.org/wiki/Shell_(computing)#Graphical_shells) is but one of the components of a [desktop environment](https://en.wikipedia.org/wiki/Desktop_environment) (read: an implementation of the [desktop metaphor](https://en.wikipedia.org/wiki/Desktop_metaphor) made of a bundle of programs running on top of a computer [operating system](https://en.wikipedia.org/wiki/Operating_system) that shares a standard [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface)).
 
